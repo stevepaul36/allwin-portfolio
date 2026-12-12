@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Allwin Steve Paul J · AI agents, retrieval and evaluation</title>
+<meta name="description" content="I&#x27;m an MScAC student at the University of Toronto with industry experience building LLM-powered agentic workflows and semantic search for enterprise clients. I focus on reliable, cost-efficient AI agents: evaluation, uncertainty-aware routing and escalation, and reusable agent harnesses that balance reliability, latency and inference cost.">
+<style>
+:root{--ink:#1b1d22;--muted:#5d6470;--line:#e3e5ea;--bg:#fbfbf9;--card:#fff;--accent:#1f5fbf;--accent-soft:#eaf1fb;--tag:#f1f2f4}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--line);background:#fff}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+header.top .brand{font-weight:650;color:var(--ink)}
+header.top nav a{margin-left:20px;color:var(--muted);font-size:14px}
+.hero{padding:64px 0 40px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted);font-weight:600}
+h1{font-size:40px;line-height:1.15;margin:10px 0 14px;letter-spacing:-.02em}
+h2{font-size:22px;margin:48px 0 14px;letter-spacing:-.01em}
+h3{font-size:17px;margin:0 0 6px}
+.lede{font-size:19px;color:#383c44;max-width:720px}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--tag);font-size:13px;color:#3b3f47;margin:0 6px 6px 0}
+.status{background:#fff4dc;color:#7a5200}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#c9d3e3;box-shadow:0 4px 18px rgba(20,40,80,.06)}
+.card p{color:var(--muted);font-size:15px;margin:6px 0 14px;flex:1}
+.card .links a{font-size:14px;margin-right:14px;font-weight:550}
+.num{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;font-weight:600}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:550;font-size:14px;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;border-color:#b9c3d3}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;font-size:13px}
+ol.ms{padding-left:20px}ol.ms li{margin:6px 0}
+.note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:56px;padding:20px 0 48px}
+.exp{margin:0 0 18px}.exp .when{color:var(--muted);font-size:14px}
+.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto}
+@media (max-width:640px){h1{font-size:30px}.hero{padding:40px 0 24px}header.top nav a{margin-left:12px}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="#">Allwin Steve Paul J</a>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">MScAC @ University of Toronto · Reliable, cost-efficient AI agents</div>
+<h1>I build AI agents and retrieval systems you can measure, trust and afford.</h1>
+<p class="lede">I&#x27;m an MScAC student at the University of Toronto with industry experience building LLM-powered agentic workflows and semantic search for enterprise clients. I focus on reliable, cost-efficient AI agents: evaluation, uncertainty-aware routing and escalation, and reusable agent harnesses that balance reliability, latency and inference cost.</p>
+<div style="margin-top:20px"><a class="btn primary" href="#projects">See the projects</a><a class="btn" href="https://www.linkedin.com/in/allwin-steve-paul-1b84a5218/">LinkedIn</a><a class="btn" href="https://github.com/stevepaul36">GitHub</a><a class="btn" href="mailto:allwin.justin@mail.utoronto.ca">Email</a></div>
+</section>
+
+<h2 id="projects">Industry-grade projects in progress</h2>
+<p style="color:var(--muted);max-width:720px;margin-top:-6px">Eight applied-research builds across banking, capital markets, security, forecasting and pharma: each with its own repo, architecture guidebook and live page, built in the open.</p>
+<div class="grid"><article class="card"><div class="num">01 · Banking · Enterprise documents</div><h3 style="margin-top:6px">Structure-Aware Graph Context for Enterprise Documents</h3><p>Retrieve from long policy and handbook PDFs by where a passage sits in the document, not only by what it says.</p>
+<div class="links"><a href="https://struct-graph-context.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/struct-graph-context">Code</a></div></article><article class="card"><div class="num">02 · Enterprise search · Evaluation</div><h3 style="margin-top:6px">Graph-Based Retrieval vs Vector Search: A Fair Comparison</h3><p>Does GraphRAG actually beat production vector search on a real corpus once the comparison is fair?</p>
+<div class="links"><a href="https://graphrag-vs-vector-eval.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/graphrag-vs-vector-eval">Code</a></div></article><article class="card"><div class="num">03 · Capital markets · Risk reporting</div><h3 style="margin-top:6px">Small, Fast Hallucination Detection for AI-Written Risk Reports</h3><p>Can a small on-prem yes/no classifier catch wrong figures in LLM-written risk commentary as well as an LLM judge, at a fraction of the cost?</p>
+<div class="links"><a href="https://fin-hallucination-checker.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/fin-hallucination-checker">Code</a></div></article><article class="card"><div class="num">04 · Security · AI code review</div><h3 style="margin-top:6px">Silence Is Not Proof: AI Reviewers and Static-Analysis Misses</h3><p>When a security scanner says &quot;nothing found&quot;, do AI reviewers stop looking — and can we give them better evidence?</p>
+<div class="links"><a href="https://scanner-silence-review.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/scanner-silence-review">Code</a></div></article><article class="card"><div class="num">05 · Forecasting · Benchmark integrity</div><h3 style="margin-top:6px">Auditing Data Leakage in Time-Series Foundation Model Benchmarks</h3><p>How much does a forecasting model&#x27;s benchmark score improve just because the test series was in its pretraining data?</p>
+<div class="links"><a href="https://tsfm-leakage-audit.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/tsfm-leakage-audit">Code</a></div></article><article class="card"><div class="num">06 · Financial AI · Agent security</div><h3 style="margin-top:6px">Team Structure and Prompt-Injection Risk in Financial Multi-Agent Systems</h3><p>Agents that resist prompt injection alone can become easier to hijack once wired into a team. Which wiring is safest?</p>
+<div class="links"><a href="https://mas-topology-injection.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/mas-topology-injection">Code</a></div></article><article class="card"><div class="num">07 · Pharma manufacturing · Agent benchmarking</div><h3 style="margin-top:6px">Synthetic Pharmaceutical Manufacturing Simulator for Agent Evaluation</h3><p>A causal simulator that writes the batch records a real plant would — with the root cause of every deviation kept as an answer key.</p>
+<div class="links"><a href="https://synthetic-pharma-mfg.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/synthetic-pharma-mfg">Code</a></div></article><article class="card"><div class="num">08 · Banking · Financial QA</div><h3 style="margin-top:6px">Which Stage Limits Your RAG? Targeted Improvements for Financial QA</h3><p>Before adding a reranker or a memory store, measure whether retrieval, evidence selection or the answer model is the bottleneck.</p>
+<div class="links"><a href="https://rag-bottleneck-diagnosis.onrender.com">Project page →</a><a href="https://github.com/stevepaul36/rag-bottleneck-diagnosis">Code</a></div></article></div>
+
+<h2>Earlier research and projects</h2>
+<div class="grid"><article class="card"><h3>Uncertainty-Aware Harness Memory for AI Agents</h3><p>Controller that picks among agent harnesses or escalates to a human using Bayesian success estimates and a contextual bandit; remembers validated workflows. In progress.</p></article><article class="card"><h3>Multimodal LLM Benchmark Suite</h3><p>Six reproducible benchmarks (TTS, speech/video understanding, video generation, safety &amp; over-refusal, agent prompt injection) with repeated runs, 95% CIs and cost on every result.</p><div class="links"><a href="https://github.com/stevepaulcanada36-dotcom/Benchmark">GitHub →</a></div></article><article class="card"><h3>PaceSense</h3><p>Voice-steered human–AI marathon prediction interface; LLM partner held to computed numbers (99.6% of fabricated numbers filtered).</p></article><article class="card"><h3>Quantized Reward Modelling on HelpSteer3</h3><p>Reward model fine-tuned on human preferences, quantized to INT8/INT4 for best-of-N selection with drift monitoring.</p></article><article class="card"><h3>Synthetic Voter Modelling &amp; 2026 Gubernatorial Forecasts</h3><p>LLM-simulated voter populations and statistical modelling with interactive visualisations.</p></article></div>
+
+<h2 id="experience">Experience</h2>
+<div class="panel"><div class="exp"><h3>System Engineer · Tata Consultancy Services</h3><div class="when">Mar 2024 – Jun 2026</div><p style="margin:4px 0 0">LLM agentic workflows that classify, assign and resolve IT tickets end to end for Bayer, on event-driven Kafka pipelines; semantic product search with SBERT embeddings and hybrid lexical+vector ranking in Elasticsearch for Best Buy, served over FastAPI.</p></div><div class="exp"><h3>Research &amp; Product Development Intern · IAAI, Bangkok</h3><div class="when">Mar – May 2023</div><p style="margin:4px 0 0">Thai-language LangChain chatbot for supply-chain operations; blockchain traceability architectures and Solidity smart contracts.</p></div><div class="exp"><h3>Data Analyst Intern · Tata Consultancy Services</h3><div class="when">Jun – Aug 2022</div><p style="margin:4px 0 0">ML and exploratory analysis of workforce data for planning decisions.</p></div></div>
+
+<h2>Education</h2>
+<div class="panel"><div class="exp"><h3>MSc Applied Computing (MScAC) · University of Toronto</h3><div class="when">Aug 2026 – Dec 2027 (expected)</div></div>
+<div class="exp" style="margin:0"><h3>B.Tech Computer Science and Business Systems · SRM University</h3><div class="when">2019 – 2023</div></div></div>
+
+<h2>Skills</h2><p><span class="pill">Python</span><span class="pill">Java</span><span class="pill">JavaScript</span><span class="pill">SQL</span><span class="pill">Agentic workflows</span><span class="pill">RAG</span><span class="pill">MCP</span><span class="pill">LangChain</span><span class="pill">LLM evaluation</span><span class="pill">LLM-as-judge</span><span class="pill">Reward models</span><span class="pill">Quantization</span><span class="pill">PyTorch</span><span class="pill">Hugging Face</span><span class="pill">SBERT</span><span class="pill">Bayesian methods</span><span class="pill">Whisper</span><span class="pill">Elasticsearch</span><span class="pill">MongoDB</span><span class="pill">FastAPI</span><span class="pill">Kafka</span><span class="pill">Grafana</span><span class="pill">AWS</span></p>
+<p style="color:var(--muted);font-size:15px">Certifications: AWS Certified ML Engineer – Associate · AWS Certified Cloud Practitioner · Microsoft Data Science</p>
+
+<h2 id="contact">Contact</h2>
+<p><a href="mailto:allwin.justin@mail.utoronto.ca">allwin.justin@mail.utoronto.ca</a> · <a href="https://www.linkedin.com/in/allwin-steve-paul-1b84a5218/">LinkedIn</a> · <a href="https://github.com/stevepaul36">GitHub</a> · Toronto, ON</p>
+<p class="note">Projects 01–08 are independent re-implementations on public data, inspired by public University of Toronto MScAC project abstracts. They are not affiliated with or endorsed by the organisations named.</p>
+</main></body></html>
