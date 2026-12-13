@@ -9,7 +9,7 @@ Personal portfolio site. Live: https://allwin-portfolio.onrender.com
 | 03 | Small, Fast Hallucination Detection for AI-Written Risk Reports | [fin-hallucination-checker](https://github.com/stevepaul36/fin-hallucination-checker) | https://fin-hallucination-checker.onrender.com |
 | 04 | Silence Is Not Proof: AI Reviewers and Static-Analysis Misses | [scanner-silence-review](https://github.com/stevepaul36/scanner-silence-review) | https://scanner-silence-review.onrender.com |
 | 05 | Auditing Data Leakage in Time-Series Foundation Model Benchmarks | [tsfm-leakage-audit](https://github.com/stevepaul36/tsfm-leakage-audit) | https://tsfm-leakage-audit.onrender.com |
-| 06 | Team Structure and Prompt-Injection Risk in Financial Multi-Agent Systems | [mas-topology-injection](https://github.com/stevepaul36/mas-topology-injection) | https://mas-topology-injection.onrender.com |
+| 06 | Team Structure and Prompt-Injection Risk in Multi-Agent IT Operations | [mas-topology-injection](https://github.com/stevepaul36/mas-topology-injection) | https://mas-topology-injection.onrender.com |
 | 07 | Synthetic Pharmaceutical Manufacturing Simulator for Agent Evaluation | [synthetic-pharma-mfg](https://github.com/stevepaul36/synthetic-pharma-mfg) | https://synthetic-pharma-mfg.onrender.com |
 | 08 | Which Stage Limits Your RAG? Targeted Improvements for Financial QA | [rag-bottleneck-diagnosis](https://github.com/stevepaul36/rag-bottleneck-diagnosis) | https://rag-bottleneck-diagnosis.onrender.com |
 
